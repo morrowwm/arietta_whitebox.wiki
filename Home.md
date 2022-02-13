@@ -2,3 +2,5 @@ This repository holds documentation, scripts and configuration I've added to the
 
 [Instructions to sync SD card with a copy on another computer](/Sync-SD-card-and-offline-copy)
 
+[Introduction to the device](/Introduction)
+

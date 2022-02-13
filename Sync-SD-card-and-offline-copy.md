@@ -11,6 +11,7 @@ Extract buster_arietta_file_system onto the two partitions to your computer.
 Then sync from the two directores to the SD card:
 
 `sudo /usr/bin/rsync -avH rootfs/ /media/user/rootfs && sync`
+
 `sudo /usr/bin/rsync -avH boot/ /media/user/boot && sync`
 
 **Be sure** to "sudo" so that the file ownership for system files is correct.
